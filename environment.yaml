@@ -5,9 +5,7 @@ channels:
 dependencies:
   - python=3.10.6
   - pip=23.0.1
-  - pytorch=2.1.0
-  - torchvision=0.16.0
-  - cudatoolkit=11.8
+  - cudatoolkit=11.7
   - numpy=1.23.3
   - cython==0.29.33
   - pip:
@@ -22,7 +20,7 @@ dependencies:
       - test-tube==0.7.5
       - streamlit==1.20.0
       - einops==0.4.1
-      - transformers==4.34.1
+      - transformers==4.30.2
       - webdataset==0.2.5
       - kornia==0.6.7
       - open_clip_torch==2.7.0
@@ -35,9 +33,13 @@ dependencies:
       - jieba==0.42.1
       - modelscope==1.10.0
       - tensorflow==2.13.0
+      - torch==2.0.1
+      - torchvision==0.15.2
       - easydict==1.10
       - xformers==0.0.20
       - subword-nmt==0.3.8
       - sacremoses==0.0.53
       - sentencepiece==0.1.99
       - fsspec
+      - diffusers==0.10.2
+      - ujson
